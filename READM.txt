@@ -1,1 +1,3 @@
-sdfsdfsdfsf
+This is a sample test file
+DEMO_MARKER is a dangerous words.
+We should remove above word.
